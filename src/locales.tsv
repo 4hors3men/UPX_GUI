@@ -1,0 +1,262 @@
+Selected rows|Filas seleccionadas|Righe selezionate|Ausgewählte Zeilen|Lignes sélectionnées|Выбранные строки|选中的行|चयनित पंक्तियाँ
+(estimated)|(estimado)|(stimato)|(geschätzt)|(estimé)|(оценка)|(估计)|(अनुमानित)
+Estimated decompression time (s):|Tiempo estimado de descompresión (s):|Tempo stimato di decompressione (s):|Geschätzte Entpackzeit (s):|Durée estimée de décompression (s):|Оценка времени распаковки (с):|预计解压时间（秒）：|अनुमानित डीकंप्रेशन समय (सेकंड):
+Listing files. Please wait…|Listando archivos. Espere…|Elenco dei file. Attendere…|Dateien werden aufgelistet. Bitte warten…|Liste des fichiers en cours. Patientez…|Получение списка файлов. Подождите…|正在列出文件，请稍候…|फ़ाइलों की सूची बन रही है। प्रतीक्षा करें…
+Could not list files:|No se pudieron listar los archivos:|Impossibile elencare i file:|Dateien konnten nicht aufgelistet werden:|Impossible de lister les fichiers :|Не удалось получить список файлов:|无法列出文件：|फ़ाइलों की सूची नहीं बन सकी:
+Remove|Quitar|Rimuovi|Entfernen|Retirer|Убрать|移除|हटाएँ
+Add|Añadir|Aggiungi|Hinzufügen|Ajouter|Добавить|添加|जोड़ें
+(output bytes)|(bytes de salida)|(byte di uscita)|(Ausgabebytes)|(octets de sortie)|(байты вывода)|(输出字节)|(आउटपुट बाइट)
+Mark|Marcar|Spunta|Markieren|Cocher|Отметить|勾选|चिह्नित करें
+All|Todos|Tutti|Alle|Tout|Все|全部|सभी
+With errors|Con errores|Con errori|Mit Fehlern|Avec erreurs|С ошибками|有错误|त्रुटि वाले
+Invert selection|Invertir marcas|Inverti spunte|Markierung umkehren|Inverser les coches|Инвертировать отметки|反向勾选|चिह्न उलटें
+None|Ninguno|Nessuno|Keine|Aucun|Ни одного|全不选|कोई नहीं
+Decompressing…|Descomprimiendo…|Decompressione…|Entpacken…|Décompression…|Распаковка…|正在解压…|डीकंप्रेस हो रहा है…
+Reduction (bytes)|Reducción (bytes)|Riduzione (byte)|Reduktion (Bytes)|Réduction (octets)|Уменьшение (байты)|减少量（字节）|कमी (बाइट)
+Dark mode|Modo oscuro|Tema scuro|Dunkelmodus|Mode sombre|Тёмная тема|深色模式|डार्क मोड
+Keep settings|Conservar ajustes|Mantieni impostazioni|Einstellungen speichern|Conserver les réglages|Сохранять настройки|保留设置|सेटिंग्स बनाए रखें
+Waiting for UPX progress…|Esperando progreso de UPX…|In attesa dell'avanzamento UPX…|Warte auf UPX-Fortschritt…|En attente de la progression UPX…|Ожидание прогресса UPX…|正在等待 UPX 进度…|UPX प्रगति की प्रतीक्षा…
+Default settings restored, including advanced options.|Se restauraron los ajustes, incluidas las opciones avanzadas.|Impostazioni predefinite ripristinate, incluse quelle avanzate.|Standardwerte einschließlich erweiterter Optionen wiederhergestellt.|Paramètres par défaut rétablis, options avancées incluses.|Настройки по умолчанию восстановлены, включая дополнительные.|已恢复默认设置，包括高级选项。|उन्नत विकल्पों सहित डिफ़ॉल्ट सेटिंग्स बहाल हुईं।
+Could not load settings:|No se pudieron cargar los ajustes:|Impossibile caricare le impostazioni:|Einstellungen konnten nicht geladen werden:|Impossible de charger les paramètres :|Не удалось загрузить настройки:|无法加载设置：|सेटिंग्स लोड नहीं हो सकीं:
+Could not enable elevated file drops. Use Add files/folder.|No se pudo habilitar el arrastre elevado. Use Añadir archivos/carpeta.|Trascinamento con privilegi elevati non disponibile. Usa Aggiungi file/cartella.|Ziehen mit erhöhten Rechten nicht verfügbar. Dateien/Ordner hinzufügen verwenden.|Glisser-déposer en mode administrateur indisponible. Utilisez Ajouter fichiers/dossier.|Перетаскивание с повышенными правами недоступно. Используйте добавление файлов/папки.|无法启用管理员模式拖放，请使用添加文件或文件夹。|व्यवस्थापक मोड में ड्रॉप सक्षम नहीं हुआ। फ़ाइल/फ़ोल्डर जोड़ें का उपयोग करें।
+Batch:|Lote:|Lotto:|Stapel:|Lot :|Пакет:|批次：|बैच:
+files|archivos|file|Dateien|fichiers|файлов|个文件|फ़ाइलें
+Decompression (%)|Descompresión (%)|Decompressione (%)|Dekompression (%)|Décompression (%)|Распаковка (%)|解压缩（%）|डीकंप्रेशन (%)
+Exact (--exact; PE unsupported)|Exactitud (--exact; no admite PE)|Esatto (--exact; PE non supportato)|Exakt (--exact; kein PE)|Exact (--exact ; PE non pris en charge)|Точно (--exact; PE не поддерживается)|精确（--exact；不支持 PE）|सटीक (--exact; PE असमर्थित)
+Progress output could not be read; check the file result.|No se pudo leer el progreso; revise el resultado del archivo.|Impossibile leggere l'avanzamento; controlla il risultato del file.|Fortschritt nicht lesbar; Dateiergebnis prüfen.|Progression illisible ; vérifiez le résultat du fichier.|Не удалось прочитать прогресс; проверьте результат файла.|无法读取进度，请检查文件结果。|प्रगति नहीं पढ़ी जा सकी; फ़ाइल का परिणाम जाँचें।
+Calibrating…|Calibrando…|Calibrazione…|Kalibrierung…|Étalonnage…|Калибровка…|正在校准…|अंशांकन हो रहा है…
+Estimated batch:|Lote estimado:|Lotto stimato:|Geschätzter Stapel:|Lot estimé :|Оценка пакета:|预计批次：|अनुमानित बैच:
+Estimated time remaining:|Tiempo restante estimado:|Tempo rimanente stimato:|Geschätzte Restzeit:|Temps restant estimé :|Оценка оставшегося времени:|预计剩余时间：|अनुमानित शेष समय:
+Time remaining: recalculating…|Tiempo restante: recalculando…|Tempo rimanente: ricalcolo…|Restzeit: Neuberechnung…|Temps restant : recalcul…|Оставшееся время: пересчёт…|剩余时间：正在重新计算…|शेष समय: फिर से गणना…
+Calibrating from the first completed file…|Calibrando con el primer archivo completado…|Calibrazione dal primo file completato…|Kalibrierung anhand der ersten fertigen Datei…|Étalonnage sur le premier fichier terminé…|Калибровка по первому завершённому файлу…|正在根据首个完成的文件校准…|पहली पूरी हुई फ़ाइल से अंशांकन…
+UPX stage (Overall):|Etapa UPX (General):|Fase UPX (Generale):|UPX-Phase (Gesamt):|Étape UPX (Globale) :|Этап UPX (общий):|UPX 阶段（总体）：|UPX चरण (समग्र):
+Save profile|Guardar perfil|Salva profilo|Profil speichern|Enregistrer le profil|Сохранить профиль|保存配置|प्रोफ़ाइल सहेजें
+Load profile|Cargar perfil|Carica profilo|Profil laden|Charger le profil|Загрузить профиль|加载配置|प्रोफ़ाइल लोड करें
+Profile saved.|Perfil guardado.|Profilo salvato.|Profil gespeichert.|Profil enregistré.|Профиль сохранён.|配置已保存。|प्रोफ़ाइल सहेजी गई।
+Profile loaded.|Perfil cargado.|Profilo caricato.|Profil geladen.|Profil chargé.|Профиль загружен.|配置已加载。|प्रोफ़ाइल लोड हुई।
+Could not save/load the profile:|No se pudo guardar/cargar el perfil:|Impossibile salvare/caricare il profilo:|Profil konnte nicht gespeichert/geladen werden:|Impossible d'enregistrer/charger le profil :|Не удалось сохранить/загрузить профиль:|无法保存或加载配置：|प्रोफ़ाइल सहेजी/लोड नहीं हो सकी:
+Ratio (%)|Ratio (%)|Rapporto (%)|Verhältnis (%)|Ratio (%)|Отношение (%)|比率（%）|अनुपात (%)
+Compression (%)|Compresión (%)|Compressione (%)|Kompression (%)|Compression (%)|Сжатие (%)|压缩率（%）|कंप्रेशन (%)
+Extension|Extensión|Estensione|Erweiterung|Extension|Расширение|扩展名|एक्सटेंशन
+Queued|En cola|In coda|In Warteschlange|En attente|В очереди|队列中|कतार में
+Windows error|Error de Windows|Errore Windows|Windows-Fehler|Erreur Windows|Ошибка Windows|Windows 错误|Windows त्रुटि
+Click List files to apply the sources and extensions.|Pulse Listar archivos para aplicar los orígenes y extensiones.|Premi Elenca file per applicare origini ed estensioni.|Dateien auflisten anklicken, um Quellen und Erweiterungen anzuwenden.|Cliquez sur Lister les fichiers pour appliquer les sources et extensions.|Нажмите «Список файлов», чтобы применить источники и расширения.|点击列出文件以应用来源和扩展名。|स्रोत और एक्सटेंशन लागू करने के लिए फ़ाइलें सूचीबद्ध करें दबाएँ।
+Add directory|Añadir carpeta|Aggiungi cartella|Ordner hinzufügen|Ajouter un dossier|Добавить папку|添加文件夹|फ़ोल्डर जोड़ें
+Add files or directories.|Añada archivos o carpetas.|Aggiungi file o cartelle.|Dateien oder Ordner hinzufügen.|Ajoutez des fichiers ou dossiers.|Добавьте файлы или папки.|请添加文件或文件夹。|फ़ाइलें या फ़ोल्डर जोड़ें।
+Enter extensions separated by semicolons, or * for all files.|Introduzca extensiones separadas por punto y coma, o * para todos.|Inserisci estensioni separate da punto e virgola, o * per tutti.|Erweiterungen mit Semikolon trennen oder * für alle Dateien.|Séparez les extensions par des points-virgules, ou * pour tous.|Введите расширения через точку с запятой или * для всех файлов.|扩展名用分号分隔，或输入 * 表示所有文件。|एक्सटेंशन अर्धविराम से अलग करें, या सभी के लिए * डालें।
+Searching for files…|Buscando archivos…|Ricerca file…|Dateisuche…|Recherche de fichiers…|Поиск файлов…|正在搜索文件…|फ़ाइलें खोजी जा रही हैं…
+Could not read:|No se pudo leer:|Impossibile leggere:|Lesen fehlgeschlagen:|Lecture impossible :|Не удалось прочитать:|无法读取：|पढ़ा नहीं जा सका:
+Link skipped:|Enlace omitido:|Collegamento ignorato:|Link übersprungen:|Lien ignoré :|Ссылка пропущена:|已跳过链接：|लिंक छोड़ा गया:
+Could not get file size:|No se pudo obtener el tamaño:|Impossibile ottenere la dimensione:|Dateigröße nicht ermittelbar:|Taille du fichier introuvable :|Не удалось получить размер файла:|无法获取文件大小：|फ़ाइल का आकार नहीं मिला:
+Source unavailable:|Origen no disponible:|Origine non disponibile:|Quelle nicht verfügbar:|Source indisponible :|Источник недоступен:|来源不可用：|स्रोत उपलब्ध नहीं:
+Could not list:|No se pudo listar:|Impossibile elencare:|Auflisten fehlgeschlagen:|Liste impossible :|Не удалось перечислить:|无法列出：|सूची नहीं बन सकी:
+Failed to read directory:|Error al leer la carpeta:|Errore di lettura della cartella:|Ordner konnte nicht gelesen werden:|Lecture du dossier impossible :|Ошибка чтения папки:|无法读取文件夹：|फ़ोल्डर पढ़ने में विफल:
+Search stopped. Only files found so far are listed.|Búsqueda detenida. Se muestran los archivos encontrados hasta ahora.|Ricerca interrotta. Sono elencati solo i file trovati finora.|Suche gestoppt. Nur bisher gefundene Dateien werden angezeigt.|Recherche arrêtée. Seuls les fichiers déjà trouvés sont listés.|Поиск остановлен. Показаны только найденные файлы.|搜索已停止，仅列出目前找到的文件。|खोज रोकी गई। अभी तक मिली फ़ाइलें ही सूचीबद्ध हैं।
+Search complete.|Búsqueda completada.|Ricerca completata.|Suche abgeschlossen.|Recherche terminée.|Поиск завершён.|搜索完成。|खोज पूरी हुई।
+Select upx.exe in the UPX field.|Seleccione upx.exe en el campo UPX.|Seleziona upx.exe nel campo UPX.|upx.exe im UPX-Feld auswählen.|Sélectionnez upx.exe dans le champ UPX.|Выберите upx.exe в поле UPX.|请在 UPX 字段中选择 upx.exe。|UPX फ़ील्ड में upx.exe चुनें।
+Check at least one file in the list.|Marque al menos un archivo.|Spunta almeno un file nell'elenco.|Mindestens eine Datei markieren.|Cochez au moins un fichier.|Отметьте хотя бы один файл.|请至少勾选一个文件。|कम से कम एक फ़ाइल चिह्नित करें।
+Waiting for batch|Esperando lote|In attesa del lotto|Warte auf Stapel|En attente du lot|Ожидание пакета|等待批次|बैच की प्रतीक्षा
+Processing|Procesando|Elaborazione|Verarbeitung|Traitement|Обработка|处理中|प्रसंस्करण जारी
+In progress|En curso|In corso|In Bearbeitung|En cours|Выполняется|进行中|प्रगति में
+Compressed|Comprimido|Compresso|Komprimiert|Compressé|Сжато|已压缩|कंप्रेस किया गया
+Decompressed|Descomprimido|Decompresso|Entpackt|Décompressé|Распаковано|已解压|डीकंप्रेस किया गया
+Test OK|Prueba OK|Test OK|Test OK|Test OK|Проверка OK|测试通过|परीक्षण सफल
+Listed|Consultado|Consultato|Abgefragt|Consulté|Просмотрено|已查询|जानकारी प्राप्त
+Error / not processed|Error / no procesado|Errore / non elaborato|Fehler / nicht verarbeitet|Erreur / non traité|Ошибка / не обработано|错误 / 未处理|त्रुटि / संसाधित नहीं
+Failed|Falló|Fallito|Fehlgeschlagen|Échec|Сбой|失败|विफल
+Exit code:|Código de salida:|Codice di uscita:|Exitcode:|Code de sortie :|Код завершения:|退出代码：|निकास कोड:
+Error|Error|Errore|Fehler|Erreur|Ошибка|错误|त्रुटि
+Completed:|Completados:|Completati:|Abgeschlossen:|Terminés :|Завершено:|已完成：|पूर्ण:
+Icons|Iconos|Icone|Symbole|Icônes|Значки|图标|आइकन
+UPX default|Predeterminado UPX|Predefinito UPX|UPX-Standard|Défaut UPX|По умолчанию UPX|UPX 默认|UPX डिफ़ॉल्ट
+Do not compress icons (0)|No comprimir iconos (0)|Non comprimere icone (0)|Symbole nicht komprimieren (0)|Ne pas compresser les icônes (0)|Не сжимать значки (0)|不压缩图标（0）|आइकन कंप्रेस न करें (0)
+Keep the first icon (1)|Conservar el primer icono (1)|Mantieni la prima icona (1)|Erstes Symbol behalten (1)|Conserver la première icône (1)|Сохранить первый значок (1)|保留第一个图标（1）|पहला आइकन रखें (1)
+Keep the first icon directory (2)|Conservar el primer directorio de iconos (2)|Mantieni la prima directory icone (2)|Erstes Symbolverzeichnis behalten (2)|Conserver le premier répertoire d'icônes (2)|Сохранить первый каталог значков (2)|保留第一个图标目录（2）|पहली आइकन निर्देशिका रखें (2)
+Compress all icons (3)|Comprimir todos los iconos (3)|Comprimi tutte le icone (3)|Alle Symbole komprimieren (3)|Compresser toutes les icônes (3)|Сжать все значки (3)|压缩所有图标（3）|सभी आइकन कंप्रेस करें (3)
+Exports|Exportaciones|Esportazioni|Exporte|Exports|Экспорты|导出表|एक्सपोर्ट
+Do not compress (0)|No comprimir (0)|Non comprimere (0)|Nicht komprimieren (0)|Ne pas compresser (0)|Не сжимать (0)|不压缩（0）|कंप्रेस न करें (0)
+Compress (1)|Comprimir (1)|Comprimi (1)|Komprimieren (1)|Compresser (1)|Сжать (1)|压缩（1）|कंप्रेस करें (1)
+Resources|Recursos|Risorse|Ressourcen|Ressources|Ресурсы|资源|संसाधन
+Do not compress resources|No comprimir recursos|Non comprimere risorse|Ressourcen nicht komprimieren|Ne pas compresser les ressources|Не сжимать ресурсы|不压缩资源|संसाधन कंप्रेस न करें
+PE relocations|Reubicaciones PE|Rilocazioni PE|PE-Relokationen|Relocalisations PE|Перемещения PE|PE 重定位|PE रीलोकेशन
+Keep (0)|Conservar (0)|Mantieni (0)|Behalten (0)|Conserver (0)|Сохранить (0)|保留（0）|रखें (0)
+Strip when allowed (1)|Eliminar si se permite (1)|Rimuovi se consentito (1)|Wenn erlaubt entfernen (1)|Supprimer si autorisé (1)|Удалить, если разрешено (1)|允许时移除（1）|अनुमति होने पर हटाएँ (1)
+Copy|Copiar|Copia|Kopieren|Copier|Копировать|复制|कॉपी करें
+Skip files with an overlay|Omitir archivos con overlay|Ignora file con overlay|Dateien mit Overlay überspringen|Ignorer les fichiers avec overlay|Пропускать файлы с оверлеем|跳过带附加数据的文件|ओवरले वाली फ़ाइलें छोड़ें
+Strip — may make the program unusable|Eliminar — puede inutilizar el programa|Rimuovi — può rendere inutilizzabile il programma|Entfernen — Programm kann unbrauchbar werden|Supprimer — peut rendre le programme inutilisable|Удалить — программа может перестать работать|移除 — 可能导致程序无法使用|हटाएँ — प्रोग्राम अनुपयोगी हो सकता है
+Keep resources (list)|Conservar recursos (lista)|Mantieni risorse (elenco)|Ressourcen behalten (Liste)|Conserver les ressources (liste)|Сохранить ресурсы (список)|保留资源（列表）|संसाधन रखें (सूची)
+Custom filter ID|ID de filtro personalizado|ID filtro personalizzato|Benutzerdefinierte Filter-ID|ID de filtre personnalisé|ID своего фильтра|自定义过滤器 ID|कस्टम फ़िल्टर ID
+Used when Filter = Custom ID.|Se usa cuando Filtro = ID personalizado.|Usato quando Filtro = ID personalizzato.|Bei Filter = Benutzerdefinierte ID verwendet.|Utilisé si Filtre = ID personnalisé.|Используется при выборе своего ID фильтра.|当过滤器为自定义 ID 时使用。|फ़िल्टर = कस्टम ID होने पर उपयोग होता है।
+All methods (--all-methods)|Todos los métodos (--all-methods)|Tutti i metodi (--all-methods)|Alle Methoden (--all-methods)|Toutes les méthodes (--all-methods)|Все методы (--all-methods)|所有方法（--all-methods）|सभी तरीके (--all-methods)
+Require exact decompression (--exact)|Exigir descompresión exacta (--exact)|Richiedi decompressione esatta (--exact)|Exaktes Entpacken verlangen (--exact)|Exiger une décompression exacte (--exact)|Требовать точную распаковку (--exact)|要求精确解压（--exact）|सटीक डीकंप्रेशन आवश्यक (--exact)
+Force compression (--force)|Forzar compresión (--force)|Forza compressione (--force)|Komprimierung erzwingen (--force)|Forcer la compression (--force)|Принудительное сжатие (--force)|强制压缩（--force）|बलपूर्वक कंप्रेशन (--force)
+Do not preserve timestamps (--no-time)|No conservar fechas (--no-time)|Non conservare date (--no-time)|Zeitstempel nicht erhalten (--no-time)|Ne pas conserver les dates (--no-time)|Не сохранять даты (--no-time)|不保留时间戳（--no-time）|समयचिह्न न रखें (--no-time)
+DOS: 8086 compatibility|DOS: compatibilidad 8086|DOS: compatibilità 8086|DOS: 8086-Kompatibilität|DOS : compatibilité 8086|DOS: совместимость 8086|DOS：8086 兼容性|DOS: 8086 अनुकूलता
+DOS EXE: no relocations|DOS EXE: sin reubicaciones|DOS EXE: senza rilocazioni|DOS EXE: keine Relokationen|DOS EXE : sans relocalisations|DOS EXE: без перемещений|DOS EXE：无重定位|DOS EXE: कोई रीलोकेशन नहीं
+DJGPP: COFF output|DJGPP: salida COFF|DJGPP: uscita COFF|DJGPP: COFF-Ausgabe|DJGPP : sortie COFF|DJGPP: вывод COFF|DJGPP：COFF 输出|DJGPP: COFF आउटपुट
+Watcom: LE output|Watcom: salida LE|Watcom: uscita LE|Watcom: LE-Ausgabe|Watcom : sortie LE|Watcom: вывод LE|Watcom：LE 输出|Watcom: LE आउटपुट
+PlayStation: 8-bit|PlayStation: 8 bits|PlayStation: 8 bit|PlayStation: 8 Bit|PlayStation : 8 bits|PlayStation: 8 бит|PlayStation：8 位|PlayStation: 8-बिट
+PlayStation: 8 MiB RAM|PlayStation: 8 MiB RAM|PlayStation: 8 MiB RAM|PlayStation: 8 MiB RAM|PlayStation : 8 Mio RAM|PlayStation: ОЗУ 8 МиБ|PlayStation：8 MiB 内存|PlayStation: 8 MiB RAM
+PlayStation: boot only|PlayStation: solo arranque|PlayStation: solo avvio|PlayStation: nur Boot|PlayStation : démarrage seul|PlayStation: только загрузка|PlayStation：仅启动|PlayStation: केवल बूट
+PlayStation: no alignment|PlayStation: sin alineación|PlayStation: nessun allineamento|PlayStation: keine Ausrichtung|PlayStation : sans alignement|PlayStation: без выравнивания|PlayStation：不对齐|PlayStation: संरेखण नहीं
+ELF: preserve build ID|ELF: conservar build ID|ELF: mantieni build ID|ELF: Build-ID erhalten|ELF : conserver le build ID|ELF: сохранить build ID|ELF：保留构建 ID|ELF: बिल्ड ID रखें
+Restore defaults|Restaurar valores|Ripristina predefiniti|Standardwerte|Valeurs par défaut|По умолчанию|恢复默认|डिफ़ॉल्ट बहाल करें
+Cancel|Cancelar|Annulla|Abbrechen|Annuler|Отмена|取消|रद्द करें
+Apply|Aplicar|Applica|Anwenden|Appliquer|Применить|应用|लागू करें
+Advanced options|Opciones avanzadas|Opzioni avanzate|Erweiterte Optionen|Options avancées|Дополнительные настройки|高级选项|उन्नत विकल्प
+Could not save preferences in AppData.|No se pudieron guardar las preferencias en AppData.|Impossibile salvare le preferenze in AppData.|Einstellungen konnten nicht in AppData gespeichert werden.|Impossible d'enregistrer les préférences dans AppData.|Не удалось сохранить настройки в AppData.|无法在 AppData 中保存首选项。|AppData में प्राथमिकताएँ सहेजी नहीं जा सकीं।
+Could not save the report.|No se pudo guardar el informe.|Impossibile salvare il rapporto.|Bericht konnte nicht gespeichert werden.|Impossible d'enregistrer le rapport.|Не удалось сохранить отчёт.|无法保存报告。|रिपोर्ट सहेजी नहीं जा सकी।
+Report saved.|Informe guardado.|Rapporto salvato.|Bericht gespeichert.|Rapport enregistré.|Отчёт сохранён.|报告已保存。|रिपोर्ट सहेजी गई।
+Failed to finish saving the report.|No se pudo finalizar la escritura del informe.|Impossibile completare il salvataggio del rapporto.|Speichern des Berichts nicht abgeschlossen.|Impossible de terminer l'enregistrement du rapport.|Не удалось завершить запись отчёта.|无法完成报告保存。|रिपोर्ट सहेजना पूरा नहीं हुआ।
+Browse…|Localizar…|Sfoglia…|Durchsuchen…|Parcourir…|Обзор…|浏览…|ब्राउज़ करें…
+Add files…|Añadir archivos…|Aggiungi file…|Dateien hinzufügen…|Ajouter des fichiers…|Добавить файлы…|添加文件…|फ़ाइलें जोड़ें…
+Or drag files and folders into this window.|O arrastre archivos y carpetas a esta ventana.|Oppure trascina file e cartelle in questa finestra.|Oder Dateien und Ordner in dieses Fenster ziehen.|Ou glissez fichiers et dossiers dans cette fenêtre.|Или перетащите файлы и папки в это окно.|或将文件和文件夹拖入此窗口。|या फ़ाइलें और फ़ोल्डर इस विंडो में खींचें।
+Subdirectories|Subcarpetas|Sottocartelle|Unterordner|Sous-dossiers|Вложенные папки|子文件夹|उपफ़ोल्डर
+Remove source|Quitar origen|Rimuovi origine|Quelle entfernen|Retirer la source|Убрать источник|移除来源|स्रोत हटाएँ
+Clear list|Limpiar lista|Svuota elenco|Liste leeren|Vider la liste|Очистить список|清空列表|सूची साफ़ करें
+Extensions|Extensiones|Estensioni|Erweiterungen|Extensions|Расширения|扩展名列表|एक्सटेंशन सूची
+List files|Listar archivos|Elenca file|Dateien auflisten|Lister les fichiers|Список файлов|列出文件|फ़ाइलें सूचीबद्ध करें
+Level / strategy|Nivel / estrategia|Livello / strategia|Stufe / Strategie|Niveau / stratégie|Уровень / стратегия|级别 / 策略|स्तर / रणनीति
+Algorithm|Algoritmo|Algoritmo|Algorithmus|Algorithme|Алгоритм|算法|एल्गोरिदम
+Filter|Filtro|Filtro|Filter|Filtre|Фильтр|过滤器|फ़िल्टर
+1 — Fastest|1 — Más rápido|1 — Più veloce|1 — Am schnellsten|1 — Le plus rapide|1 — Самый быстрый|1 — 最快|1 — सबसे तेज़
+9 — Higher compression|9 — Mayor compresión|9 — Compressione maggiore|9 — Höhere Kompression|9 — Compression maximale|9 — Большее сжатие|9 — 更高压缩率|9 — अधिक कंप्रेशन
+Automatic|Automático|Automatico|Automatisch|Automatique|Автоматически|自动|स्वचालित
+No LZMA (--no-lzma)|Sin LZMA (--no-lzma)|Senza LZMA (--no-lzma)|Ohne LZMA (--no-lzma)|Sans LZMA (--no-lzma)|Без LZMA (--no-lzma)|不使用 LZMA（--no-lzma）|LZMA नहीं (--no-lzma)
+All filters|Todos los filtros|Tutti i filtri|Alle Filter|Tous les filtres|Все фильтры|所有过滤器|सभी फ़िल्टर
+No filter|Sin filtro|Nessun filtro|Kein Filter|Aucun filtre|Без фильтра|无过滤器|कोई फ़िल्टर नहीं
+Custom ID (advanced)|ID personalizado (avanzado)|ID personalizzato (avanzato)|Eigene ID (erweitert)|ID personnalisé (avancé)|Свой ID (дополнительно)|自定义 ID（高级）|कस्टम ID (उन्नत)
+Back up|Realizar copia de seguridad|Esegui backup|Backup durchführen|Effectuer une sauvegarde|Выполнить резервное копирование|执行备份|बैकअप करें
+Compress|Comprimir|Comprimi|Komprimieren|Compresser|Сжать|压缩|कंप्रेस करें
+Decompress|Descomprimir|Decomprimi|Entpacken|Décompresser|Распаковать|解压|डीकंप्रेस करें
+Test integrity|Probar integridad|Verifica integrità|Integrität prüfen|Vérifier l'intégrité|Проверить целостность|检查完整性|अखंडता जाँचें
+List (UPX -l)|Consultar (UPX -l)|Consulta (UPX -l)|Abfragen (UPX -l)|Consulter (UPX -l)|Просмотр (UPX -l)|查询（UPX -l）|जानकारी (UPX -l)
+Start|Iniciar|Avvia|Starten|Démarrer|Начать|开始|शुरू करें
+Stop after current|Parar tras el actual|Ferma a fine file|Danach stoppen|Arrêt après fichier|Стоп после текущего|当前完成后停止|वर्तमान के बाद रोकें
+Check all|Marcar todos|Spunta tutti|Alle markieren|Tout cocher|Отметить всё|全部勾选|सभी चिह्नित करें
+Uncheck all|Desmarcar todos|Deseleziona tutti|Alle abwählen|Tout décocher|Снять все отметки|全部取消勾选|सभी चिह्न हटाएँ
+Export…|Exportar…|Esporta…|Exportieren…|Exporter…|Экспорт…|导出…|निर्यात…
+UPX help|Ayuda UPX|Guida UPX|UPX-Hilfe|Aide UPX|Справка UPX|UPX 帮助|UPX सहायता
+About|Acerca de|Informazioni|Über|À propos|О программе|关于|परिचय
+File|Archivo|File|Datei|Fichier|Файл|文件|फ़ाइल
+Status|Estado|Stato|Status|État|Состояние|状态|स्थिति
+Progress|Progreso|Avanzamento|Fortschritt|Progression|Прогресс|进度|प्रगति
+Before (bytes)|Antes (bytes)|Prima (byte)|Vorher (Bytes)|Avant (octets)|До (байты)|之前（字节）|पहले (बाइट)
+After (bytes)|Después (bytes)|Dopo (byte)|Nachher (Bytes)|Après (octets)|После (байты)|之后（字节）|बाद में (बाइट)
+UPX original|Original UPX|Originale UPX|UPX-Original|Original UPX|Исходный UPX|UPX 原始大小|UPX मूल
+UPX compressed|Comprimido UPX|Compresso UPX|UPX-komprimiert|Compressé UPX|Сжатый UPX|UPX 压缩大小|UPX कंप्रेस
+Savings|Ahorro|Risparmio|Ersparnis|Gain|Экономия|节省量|बचत
+Format|Formato|Formato|Format|Format|Формат|格式|प्रारूप
+Full path|Ruta completa|Percorso completo|Vollständiger Pfad|Chemin complet|Полный путь|完整路径|पूरा पथ
+Path|Ruta|Percorso|Pfad|Chemin|Путь|路径|पथ
+Add sources and click List files.|Añada orígenes y pulse Listar archivos.|Aggiungi origini e premi Elenca file.|Quellen hinzufügen und Dateien auflisten anklicken.|Ajoutez des sources puis cliquez sur Lister les fichiers.|Добавьте источники и нажмите «Список файлов».|添加来源后点击列出文件。|स्रोत जोड़ें और फ़ाइलें सूचीबद्ध करें दबाएँ।
+File progress from UPX; overall progress weighted by file size.|Progreso de UPX; total ponderado por tamaño.|Avanzamento UPX; totale ponderato per dimensione.|UPX-Fortschritt; Gesamtfortschritt nach Dateigröße gewichtet.|Progression UPX ; total pondéré par taille.|Прогресс UPX; общий прогресс взвешен по размеру файлов.|UPX 文件进度；总进度按文件大小加权。|UPX प्रगति; कुल प्रगति फ़ाइल आकार के अनुसार।
+Stop requested. Waiting for the current file to finish…|Parada solicitada. Esperando al archivo actual…|Arresto richiesto. In attesa del file attuale…|Stopp angefordert. Warte auf aktuelle Datei…|Arrêt demandé. En attente du fichier courant…|Остановка запрошена. Ожидание текущего файла…|已请求停止，正在等待当前文件完成…|रोकने का अनुरोध हुआ। वर्तमान फ़ाइल की प्रतीक्षा…
+Select upx.exe.|Seleccione upx.exe.|Seleziona upx.exe.|upx.exe auswählen.|Sélectionnez upx.exe.|Выберите upx.exe.|选择 upx.exe。|upx.exe चुनें।
+UPX help is shown in the log.|La ayuda de UPX aparece en el registro.|La guida UPX è nel registro.|UPX-Hilfe wird im Protokoll angezeigt.|L'aide UPX est affichée dans le journal.|Справка UPX показана в журнале.|UPX 帮助已显示在日志中。|UPX सहायता लॉग में दिखाई गई है।
+file(s). Check the files you want and click Start.|archivo(s). Marque los deseados y pulse Iniciar.|file. Spunta quelli desiderati e premi Avvia.|Datei(en). Gewünschte markieren und Starten anklicken.|fichier(s). Cochez ceux souhaités et cliquez sur Démarrer.|файл(ов). Отметьте нужные и нажмите «Начать».|个文件。勾选所需文件并点击开始。|फ़ाइलें। इच्छित फ़ाइलें चिह्नित करें और शुरू करें दबाएँ।
+Overall progress:|Progreso total:|Avanzamento totale:|Gesamtfortschritt:|Progression globale :|Общий прогресс:|总进度：|कुल प्रगति:
+% (UPX stage)|% (etapa UPX)|% (fase UPX)|% (UPX-Phase)|% (étape UPX)|% (этап UPX)|%（UPX 阶段）|% (UPX चरण)
+Not started|No iniciado|Non avviato|Nicht gestartet|Non démarré|Не начато|未开始|शुरू नहीं हुआ
+The window will close when the current file finishes.|La ventana se cerrará al terminar el archivo actual.|La finestra si chiuderà al termine del file attuale.|Das Fenster schließt nach der aktuellen Datei.|La fenêtre se fermera à la fin du fichier courant.|Окно закроется после завершения текущего файла.|当前文件完成后将关闭窗口。|वर्तमान फ़ाइल पूरी होने पर विंडो बंद होगी।
+Could not create an unused backup name.|No se pudo crear un nombre libre para la copia.|Impossibile creare un nome libero per il backup.|Kein freier Sicherungsname verfügbar.|Impossible de créer un nom de sauvegarde libre.|Не удалось создать свободное имя резервной копии.|无法创建未使用的备份名称。|बैकअप के लिए नया नाम नहीं बन सका।
+File unavailable or changed into a link/directory. List files again.|Archivo no disponible o convertido en enlace/carpeta. Liste de nuevo.|File non disponibile o divenuto collegamento/cartella. Elenca di nuovo.|Datei nicht verfügbar oder nun Link/Ordner. Erneut auflisten.|Fichier indisponible ou devenu lien/dossier. Relancez la liste.|Файл недоступен или стал ссылкой/папкой. Обновите список.|文件不可用或已变为链接/文件夹，请重新列出。|फ़ाइल उपलब्ध नहीं या लिंक/फ़ोल्डर बनी है। फिर सूची बनाएँ।
+The running application and UPX cannot be processed.|No se puede procesar la aplicación ni el UPX en uso.|L'applicazione e UPX in uso non possono essere elaborati.|Laufende Anwendung und UPX können nicht verarbeitet werden.|L'application et UPX en cours ne peuvent pas être traités.|Нельзя обрабатывать запущенное приложение и UPX.|不能处理正在运行的应用程序和 UPX。|चल रहे अनुप्रयोग और UPX को संसाधित नहीं किया जा सकता।
+Successful:|Éxitos:|Riusciti:|Erfolgreich:|Réussis :|Успешно:|成功：|सफल:
+Errors:|Errores:|Errori:|Fehler:|Erreurs :|Ошибки:|错误数：|त्रुटियाँ:
+Batch stopped.|Lote detenido.|Lotto interrotto.|Stapel gestoppt.|Lot arrêté.|Пакет остановлен.|批次已停止。|बैच रोका गया।
+New batch|Nuevo lote|Nuovo lotto|Neuer Stapel|Nouveau lot|Новый пакет|新批次|नया बैच
+Import…|Importar…|Importa…|Importieren…|Importer…|Импорт…|导入…|आयात…
+No valid files in CSV. The current list was kept.|No hay archivos válidos en el CSV. Se conservó la lista.|Nessun file valido nel CSV. Elenco attuale mantenuto.|Keine gültigen Dateien im CSV. Aktuelle Liste beibehalten.|Aucun fichier valide dans le CSV. Liste actuelle conservée.|В CSV нет допустимых файлов. Текущий список сохранён.|CSV 中没有有效文件，已保留当前列表。|CSV में मान्य फ़ाइलें नहीं। वर्तमान सूची रखी गई।
+CSV imported:|CSV importado:|CSV importato:|CSV importiert:|CSV importé :|CSV импортирован:|CSV 已导入：|CSV आयात हुआ:
+Skipped:|Omitidos:|Ignorati:|Übersprungen:|Ignorés :|Пропущено:|已跳过：|छोड़े गए:
+Could not import CSV:|No se pudo importar CSV:|Impossibile importare CSV:|CSV-Import fehlgeschlagen:|Import CSV impossible :|Не удалось импортировать CSV:|无法导入 CSV：|CSV आयात नहीं हुआ:
+Language|Idioma|Lingua|Sprache|Langue|Язык|语言|भाषा
+Select files|Seleccionar archivos|Seleziona file|Dateien auswählen|Sélectionner des fichiers|Выбрать файлы|选择文件|फ़ाइलें चुनें
+Select folder|Seleccionar carpeta|Seleziona cartella|Ordner auswählen|Sélectionner un dossier|Выбрать папку|选择文件夹|फ़ोल्डर चुनें
+Export report|Exportar informe|Esporta rapporto|Bericht exportieren|Exporter le rapport|Экспорт отчёта|导出报告|रिपोर्ट निर्यात करें
+Executables|Ejecutables|Eseguibili|Ausführbare Dateien|Exécutables|Исполняемые файлы|可执行文件|निष्पादन योग्य फ़ाइलें
+Executables and libraries|Ejecutables y bibliotecas|Eseguibili e librerie|Programme und Bibliotheken|Exécutables et bibliothèques|Программы и библиотеки|可执行文件和库|प्रोग्राम और लाइब्रेरी
+All files|Todos los archivos|Tutti i file|Alle Dateien|Tous les fichiers|Все файлы|所有文件|सभी फ़ाइलें
+UPX profile (JSON)|Perfil UPX (JSON)|Profilo UPX (JSON)|UPX-Profil (JSON)|Profil UPX (JSON)|Профиль UPX (JSON)|UPX 配置（JSON）|UPX प्रोफ़ाइल (JSON)
+CSV report|Informe CSV|Rapporto CSV|CSV-Bericht|Rapport CSV|Отчёт CSV|CSV 报告|CSV रिपोर्ट
+Processing log|Registro de procesamiento|Registro elaborazione|Verarbeitungsprotokoll|Journal de traitement|Журнал обработки|处理日志|प्रसंस्करण लॉग
+Unprocessed bytes|Bytes no procesados|Byte non elaborati|Unverarbeitete Bytes|Octets non traités|Необработанные байты|未处理字节|असंसाधित बाइट
+Processed bytes (success)|Bytes procesados (éxito)|Byte elaborati (successo)|Verarbeitete Bytes (erfolgreich)|Octets traités (succès)|Обработано байт (успешно)|已处理字节（成功）|संसाधित बाइट (सफल)
+Bytes reduced|Bytes reducidos|Byte ridotti|Reduzierte Bytes|Octets économisés|Уменьшено байт|减少字节|घटे हुए बाइट
+--exact applies to compression; UPX 5.2.1 does not support it for Windows PE.|--exact se aplica a la compresión; UPX 5.2.1 no lo admite para Windows PE.|--exact riguarda la compressione; UPX 5.2.1 non lo supporta per Windows PE.|--exact gilt für Komprimierung; UPX 5.2.1 unterstützt es nicht für Windows PE.|--exact concerne la compression ; UPX 5.2.1 ne le prend pas en charge pour Windows PE.|--exact относится к сжатию; UPX 5.2.1 не поддерживает его для Windows PE.|--exact 用于压缩；UPX 5.2.1 不支持对 Windows PE 使用该选项。|--exact कंप्रेशन के लिए है; UPX 5.2.1 इसे Windows PE पर समर्थित नहीं करता।
+--exact cannot be combined with stripping the overlay.|--exact no se puede combinar con eliminar el overlay.|--exact non è compatibile con la rimozione dell'overlay.|--exact kann nicht mit dem Entfernen des Overlays kombiniert werden.|--exact ne peut pas être combiné à la suppression de l'overlay.|--exact нельзя сочетать с удалением оверлея.|--exact 不能与移除附加数据同时使用。|--exact को ओवरले हटाने के साथ उपयोग नहीं किया जा सकता।
+UPX 5.2.1 does not support --exact for Windows PE files. Uncheck Exact in Advanced options to process this batch.|UPX 5.2.1 no admite --exact para Windows PE. Desmarque Exactitud en Opciones avanzadas para procesar el lote.|UPX 5.2.1 non supporta --exact per Windows PE. Disattiva Esatto nelle opzioni avanzate per elaborare il lotto.|UPX 5.2.1 unterstützt --exact nicht für Windows PE. Exakt in den erweiterten Optionen abwählen, um den Stapel zu verarbeiten.|UPX 5.2.1 ne prend pas en charge --exact pour Windows PE. Décochez Exact dans les options avancées pour traiter ce lot.|UPX 5.2.1 не поддерживает --exact для Windows PE. Снимите флажок «Точно» в дополнительных настройках.|UPX 5.2.1 不支持对 Windows PE 使用 --exact。请在高级选项中取消精确选项后处理此批次。|UPX 5.2.1 Windows PE पर --exact समर्थित नहीं करता। बैच संसाधित करने के लिए उन्नत विकल्पों में सटीक हटाएँ।
+Ratio = After / Before × 100. Compression = 100 − Ratio. Click a column header to sort.|Ratio = Después / Antes × 100. Compresión = 100 − Ratio. Pulse el encabezado para ordenar.|Rapporto = Dopo / Prima × 100. Compressione = 100 − Rapporto. Premi l'intestazione per ordinare.|Verhältnis = Nachher / Vorher × 100. Kompression = 100 − Verhältnis. Zum Sortieren Spaltenkopf anklicken.|Ratio = Après / Avant × 100. Compression = 100 − Ratio. Cliquez sur un en-tête pour trier.|Отношение = После / До × 100. Сжатие = 100 − Отношение. Нажмите заголовок для сортировки.|比率 = 之后 / 之前 × 100。压缩率 = 100 − 比率。点击列标题排序。|अनुपात = बाद में / पहले × 100। कंप्रेशन = 100 − अनुपात। क्रमबद्ध करने के लिए शीर्षक दबाएँ।
+Enter a valid filter ID (0 to 255 or hexadecimal) in Advanced options.|Introduzca un ID de filtro válido (0–255 o hexadecimal) en Opciones avanzadas.|Inserisci un ID filtro valido (0–255 o esadecimale) nelle opzioni avanzate.|Gültige Filter-ID (0–255 oder hexadezimal) in den erweiterten Optionen eingeben.|Saisissez un ID de filtre valide (0–255 ou hexadécimal) dans les options avancées.|Введите допустимый ID фильтра (0–255 или шестнадцатеричный) в дополнительных настройках.|请在高级选项中输入有效过滤器 ID（0–255 或十六进制）。|उन्नत विकल्पों में मान्य फ़िल्टर ID (0–255 या हेक्साडेसिमल) डालें।
+For Brute, Ultra Brute or All methods, choose Automatic or No LZMA. To select a fixed algorithm, use Default, levels 1–9 or Best.|Para Brute, Ultra Brute o Todos los métodos, elija Automático o Sin LZMA. Para un algoritmo fijo, use Predeterminado, niveles 1–9 o Best.|Per Brute, Ultra Brute o Tutti i metodi, scegli Automatico o Senza LZMA. Per un algoritmo fisso usa Predefinito, livelli 1–9 o Best.|Für Brute, Ultra Brute oder Alle Methoden Automatisch oder Ohne LZMA wählen. Für einen festen Algorithmus Standard, Stufen 1–9 oder Best verwenden.|Pour Brute, Ultra Brute ou Toutes les méthodes, choisissez Automatique ou Sans LZMA. Pour un algorithme fixe, utilisez Défaut, niveaux 1–9 ou Best.|Для Brute, Ultra Brute или всех методов выберите «Автоматически» или «Без LZMA». Для фиксированного алгоритма используйте значение по умолчанию, уровни 1–9 или Best.|Brute、Ultra Brute 或所有方法请使用自动或不使用 LZMA。固定算法请使用默认、1–9 级或 Best。|Brute, Ultra Brute या सभी तरीकों के लिए स्वचालित या LZMA नहीं चुनें। निश्चित एल्गोरिदम हेतु डिफ़ॉल्ट, 1–9 या Best उपयोग करें।
+Brute and Ultra Brute search filters. Select Automatic or All filters.|Brute y Ultra Brute buscan filtros. Seleccione Automático o Todos los filtros.|Brute e Ultra Brute cercano i filtri. Seleziona Automatico o Tutti i filtri.|Brute und Ultra Brute suchen Filter. Automatisch oder Alle Filter wählen.|Brute et Ultra Brute recherchent les filtres. Choisissez Automatique ou Tous les filtres.|Brute и Ultra Brute перебирают фильтры. Выберите «Автоматически» или «Все фильтры».|Brute 和 Ultra Brute 会搜索过滤器。请选择自动或所有过滤器。|Brute और Ultra Brute फ़िल्टर खोजते हैं। स्वचालित या सभी फ़िल्टर चुनें।
+Windows PE — Default leaves the choice to UPX.|Windows PE — Predeterminado deja la decisión a UPX.|Windows PE — Predefinito lascia la scelta a UPX.|Windows PE — Standard überlässt UPX die Wahl.|Windows PE — Défaut laisse UPX choisir.|Windows PE — По умолчанию выбор остаётся за UPX.|Windows PE — 默认由 UPX 决定。|Windows PE — डिफ़ॉल्ट में UPX निर्णय लेता है।
+Other formats — enable only for files of the matching format.|Otros formatos — active solo para archivos del formato correspondiente.|Altri formati — attiva solo per file del formato corrispondente.|Andere Formate — nur für Dateien im passenden Format aktivieren.|Autres formats — activez uniquement pour les fichiers du format correspondant.|Другие форматы — включайте только для файлов соответствующего формата.|其他格式 — 仅对相应格式的文件启用。|अन्य प्रारूप — केवल संबंधित प्रारूप की फ़ाइलों के लिए सक्षम करें।
+Support depends on the format and UPX version; errors appear in the log.|La compatibilidad depende del formato y versión de UPX; los errores aparecen en el registro.|Il supporto dipende da formato e versione UPX; gli errori appaiono nel registro.|Unterstützung hängt von Format und UPX-Version ab; Fehler stehen im Protokoll.|La prise en charge dépend du format et de la version UPX ; les erreurs figurent dans le journal.|Поддержка зависит от формата и версии UPX; ошибки видны в журнале.|支持情况取决于格式和 UPX 版本；错误显示在日志中。|समर्थन प्रारूप और UPX संस्करण पर निर्भर है; त्रुटियाँ लॉग में दिखती हैं।
+Ratio = compressed / original. Extensions select candidates; UPX checks the actual format.|Ratio = comprimido / original. Las extensiones filtran candidatos; UPX verifica el formato real.|Rapporto = compresso / originale. Le estensioni filtrano i candidati; UPX verifica il formato reale.|Verhältnis = komprimiert / original. Erweiterungen filtern Kandidaten; UPX prüft das tatsächliche Format.|Ratio = compressé / original. Les extensions filtrent les candidats ; UPX vérifie le format réel.|Отношение = сжатый / исходный. Расширения отбирают файлы; UPX проверяет реальный формат.|比率 = 压缩大小 / 原始大小。扩展名筛选候选文件；UPX 检查实际格式。|अनुपात = कंप्रेस / मूल। एक्सटेंशन फ़ाइलें छाँटते हैं; UPX वास्तविक प्रारूप जाँचता है।
+Native C++ interface / Windows x64|Interfaz nativa C++ / Windows x64|Interfaccia nativa C++ / Windows x64|Native C++-Oberfläche / Windows x64|Interface native C++ / Windows x64|Нативный интерфейс C++ / Windows x64|原生 C++ 界面 / Windows x64|नेटिव C++ इंटरफ़ेस / Windows x64
+All rights reserved.|Todos los derechos reservados.|Tutti i diritti riservati.|Alle Rechte vorbehalten.|Tous droits réservés.|Все права защищены.|保留所有权利。|सर्वाधिकार सुरक्षित।
+UPX credits|UPX es un proyecto independiente de Markus Oberhumer, Laszlo Molnar y John Reiser. Licencias en UPX-licencas.|UPX è un progetto indipendente di Markus Oberhumer, Laszlo Molnar e John Reiser. Licenze in UPX-licencas.|UPX ist ein unabhängiges Projekt von Markus Oberhumer, Laszlo Molnar und John Reiser. Lizenzen in UPX-licencas.|UPX est un projet indépendant de Markus Oberhumer, Laszlo Molnar et John Reiser. Licences dans UPX-licencas.|UPX — независимый проект Markus Oberhumer, Laszlo Molnar и John Reiser. Лицензии в UPX-licencas.|UPX 是 Markus Oberhumer、Laszlo Molnar 和 John Reiser 的独立项目。许可证位于 UPX-licencas。|UPX Markus Oberhumer, Laszlo Molnar और John Reiser का स्वतंत्र प्रोजेक्ट है। लाइसेंस UPX-licencas में हैं।
+
+Selected rows (Unmark)|Filas seleccionadas (Desmarcar)|Righe selezionate (Togli spunta)|Ausgewählte Zeilen (Abwählen)|Lignes sélectionnées (Décocher)|Выбранные строки (Снять отметки)|选中的行（取消勾选）|चयनित पंक्तियाँ (चिह्न हटाएँ)
+
+Backups…|Copias de seguridad…|Backup…|Sicherungen…|Sauvegardes…|Резервные копии…|备份…|बैकअप…
+Restore backups|Restaurar copias de seguridad|Ripristina backup|Sicherungen wiederherstellen|Restaurer les sauvegardes|Восстановить резервные копии|还原备份|बैकअप पुनर्स्थापित करें
+Delete backups|Eliminar copias de seguridad|Elimina backup|Sicherungen löschen|Supprimer les sauvegardes|Удалить резервные копии|删除备份|बैकअप हटाएँ
+Delete the current files and restore backups for checked items?|¿Eliminar los archivos actuales y restaurar las copias de los elementos marcados?|Eliminare i file attuali e ripristinare i backup degli elementi spuntati?|Aktuelle Dateien löschen und Sicherungen der angekreuzten Einträge wiederherstellen?|Supprimer les fichiers actuels et restaurer les sauvegardes des éléments cochés ?|Удалить текущие файлы и восстановить резервные копии отмеченных элементов?|删除当前文件并还原已勾选项目的备份？|वर्तमान फ़ाइलें हटाकर चिह्नित आइटम के बैकअप पुनर्स्थापित करें?
+Delete all backups for checked items?|¿Eliminar todas las copias de los elementos marcados?|Eliminare tutti i backup degli elementi spuntati?|Alle Sicherungen der angekreuzten Einträge löschen?|Supprimer toutes les sauvegardes des éléments cochés ?|Удалить все резервные копии отмеченных элементов?|删除已勾选项目的所有备份？|चिह्नित आइटम के सभी बैकअप हटाएँ?
+ file(s).| archivo(s).| file.| Datei(en).| fichier(s).| файл(ов).| 个文件。| फ़ाइलें।
+Backup not found.|Copia de seguridad no encontrada.|Backup non trovato.|Sicherung nicht gefunden.|Sauvegarde introuvable.|Резервная копия не найдена.|未找到备份。|बैकअप नहीं मिला।
+Restoring: |Restaurando: |Ripristino: |Wiederherstellung: |Restauration : |Восстановление: |正在还原：|पुनर्स्थापन: 
+Backup restored|Copia restaurada|Backup ripristinato|Sicherung wiederhergestellt|Sauvegarde restaurée|Резервная копия восстановлена|备份已还原|बैकअप पुनर्स्थापित
+Backup deleted: |Copia eliminada: |Backup eliminato: |Sicherung gelöscht: |Sauvegarde supprimée : |Резервная копия удалена: |备份已删除：|बैकअप हटाया गया: 
+Backups deleted|Copias eliminadas|Backup eliminati|Sicherungen gelöscht|Sauvegardes supprimées|Резервные копии удалены|备份已删除|बैकअप हटाए गए
+Backup operation failed|Error en las copias|Operazione backup fallita|Sicherungsvorgang fehlgeschlagen|Échec de l’opération de sauvegarde|Ошибка операции с резервными копиями|备份操作失败|बैकअप कार्रवाई विफल
+Backups deleted: |Copias eliminadas: |Backup eliminati: |Sicherungen gelöscht: |Sauvegardes supprimées : |Удалено резервных копий: |已删除备份数：|हटाए गए बैकअप: 
+Files processed (total)|Archivos procesados (total)|File elaborati (totale)|Verarbeitete Dateien (gesamt)|Fichiers traités (total)|Обработано файлов (всего)|已处理文件（总计）|संसाधित फ़ाइलें (कुल)
+Files processed (success)|Archivos procesados (éxito)|File elaborati (successo)|Verarbeitete Dateien (erfolgreich)|Fichiers traités (succès)|Обработано файлов (успешно)|已处理文件（成功）|संसाधित फ़ाइलें (सफल)
+Files processed (failed)|Archivos procesados (fallo)|File elaborati (errore)|Verarbeitete Dateien (fehlgeschlagen)|Fichiers traités (échec)|Обработано файлов (ошибка)|已处理文件（失败）|संसाधित फ़ाइलें (विफल)
+Total bytes|Bytes totales|Byte totali|Bytes gesamt|Total des octets|Всего байт|总字节数|कुल बाइट
+Percentage of bytes processed|Porcentaje de bytes procesados|Percentuale di byte elaborati|Anteil verarbeiteter Bytes|Pourcentage d’octets traités|Процент обработанных байт|已处理字节百分比|संसाधित बाइट का प्रतिशत
+Reduction percentage|Porcentaje de reducción|Percentuale di riduzione|Reduktionsprozentsatz|Pourcentage de réduction|Процент уменьшения|减少百分比|कमी का प्रतिशत
+
+Profiles…|Perfiles…|Profili…|Profile…|Profils…|Профили…|配置…|प्रोफ़ाइल…
+Clear log|Limpiar registro|Pulisci registro|Protokoll leeren|Effacer le journal|Очистить журнал|清空日志|लॉग साफ़ करें
+Success rate (%)|Tasa de éxito (%)|Tasso di successo (%)|Erfolgsquote (%)|Taux de réussite (%)|Доля успехов (%)|成功率 (%)|सफलता दर (%)
+Bytes processed (total)|Bytes procesados (total)|Byte elaborati (totale)|Verarbeitete Bytes (gesamt)|Octets traités (total)|Обработано байт (всего)|已处理字节（总计）|संसाधित बाइट (कुल)
+Bytes processed (failed)|Bytes procesados (fallo)|Byte elaborati (errore)|Verarbeitete Bytes (fehlgeschlagen)|Octets traités (échec)|Обработано байт (ошибка)|已处理字节（失败）|संसाधित बाइट (विफल)
+Resulting bytes|Bytes resultantes|Byte risultanti|Resultierende Bytes|Octets résultants|Итоговые байты|结果字节数|परिणामी बाइट
+Bytes processed - success (%)|Bytes procesados - éxito (%)|Byte elaborati - successo (%)|Verarbeitete Bytes - erfolgreich (%)|Octets traités - succès (%)|Обработано байт - успешно (%)|已处理字节 - 成功 (%)|संसाधित बाइट - सफल (%)
+Bytes processed - failed (%)|Bytes procesados - fallo (%)|Byte elaborati - errore (%)|Verarbeitete Bytes - fehlgeschlagen (%)|Octets traités - échec (%)|Обработано байт - ошибка (%)|已处理字节 - 失败 (%)|संसाधित बाइट - विफल (%)
+Resulting bytes (%)|Bytes resultantes (%)|Byte risultanti (%)|Resultierende Bytes (%)|Octets résultants (%)|Итоговые байты (%)|结果字节 (%)|परिणामी बाइट (%)
+Bytes reduced (%)|Bytes reducidos (%)|Byte ridotti (%)|Reduzierte Bytes (%)|Octets économisés (%)|Уменьшено байт (%)|减少字节 (%)|घटे हुए बाइट (%)
+
+Difference|Diferencia|Differenza|Differenz|Différence|Разница|差值|अंतर
+
+Delete backups (latest)|Eliminar copias de seguridad (más recientes)|Elimina backup (più recenti)|Backups löschen (neueste)|Supprimer les sauvegardes (les plus récentes)|Удалить резервные копии (последние)|删除备份（最新）|बैकअप हटाएँ (नवीनतम)
+Delete backups (ALL)|Eliminar copias de seguridad (TODAS)|Elimina backup (TUTTI)|Backups löschen (ALLE)|Supprimer les sauvegardes (TOUTES)|Удалить резервные копии (ВСЕ)|删除备份（全部）|बैकअप हटाएँ (सभी)
+Delete the latest backups of the marked items?|¿Eliminar las copias de seguridad más recientes de los elementos marcados?|Eliminare i backup più recenti degli elementi spuntati?|Die neuesten Backups der markierten Elemente löschen?|Supprimer les sauvegardes les plus récentes des éléments cochés ?|Удалить последние резервные копии отмеченных элементов?|删除已勾选项目的最新备份？|चिह्नित आइटम के नवीनतम बैकअप हटाएँ?
+Detail (output)|Detalle (output)|Dettaglio (output)|Detail (output)|Détail (output)|Подробности (output)|详情 (output)|विवरण (output)
+
+Details (output)|Detalles (output)|Dettagli (output)|Details (output)|Détails (output)|Подробности (output)|详情 (output)|विवरण (output)
+Existing backups:|Copias de seguridad existentes:|Backup esistenti:|Vorhandene Backups:|Sauvegardes existantes :|Существующие резервные копии:|现有备份：|मौजूदा बैकअप:
+Could not count backups:|No se pudieron contar las copias de seguridad:|Impossibile contare i backup:|Backups konnten nicht gezählt werden:|Impossible de compter les sauvegardes :|Не удалось подсчитать резервные копии:|无法统计备份：|बैकअप की गणना नहीं हो सकी:
+
+Files with backups:|Archivos con copias de seguridad:|File con backup:|Dateien mit Backups:|Fichiers avec sauvegardes :|Файлы с резервными копиями:|有备份的文件：|बैकअप वाली फ़ाइलें:
+
+Stop now|Interrumpir ahora|Interrompi ora|Jetzt abbrechen|Interrompre maintenant|Прервать сейчас|立即中断|अभी रोकें
+Interrupted|Interrumpido|Interrotto|Abgebrochen|Interrompu|Прервано|已中断|बाधित
+Stopping the current process…|Interrumpiendo el proceso actual…|Interruzione del processo corrente…|Aktueller Prozess wird abgebrochen…|Interruption du processus actuel…|Прерывание текущего процесса…|正在中断当前进程…|वर्तमान प्रक्रिया रोकी जा रही है…
+Interrupted: original file restored.|Interrumpido: archivo original restaurado.|Interrotto: file originale ripristinato.|Abgebrochen: Originaldatei wiederhergestellt.|Interrompu : fichier original restauré.|Прервано: исходный файл восстановлен.|已中断：原始文件已恢复。|बाधित: मूल फ़ाइल पुनर्स्थापित की गई।
+Original copy kept for recovery:|Copia original conservada para recuperación:|Copia originale conservata per il recupero:|Originalkopie zur Wiederherstellung aufbewahrt:|Copie originale conservée pour récupération :|Исходная копия сохранена для восстановления:|保留用于恢复的原始副本：|पुनर्प्राप्ति के लिए मूल प्रति सुरक्षित:
+Stop UPX now and cancel the rest of the batch? The current file will be restored from the temporary copy if it is being modified.|¿Interrumpir UPX ahora y cancelar el resto del lote? El archivo actual se restaurará desde la copia temporal si está siendo modificado.|Interrompere UPX ora e annullare il resto del lotto? Il file corrente verrà ripristinato dalla copia temporanea se è in fase di modifica.|UPX jetzt abbrechen und den Rest des Stapels abbrechen? Die aktuelle Datei wird bei Änderungen aus der temporären Kopie wiederhergestellt.|Interrompre UPX maintenant et annuler le reste du lot ? Le fichier actuel sera restauré depuis la copie temporaire s’il est en cours de modification.|Прервать UPX сейчас и отменить оставшуюся часть пакета? Если текущий файл изменяется, он будет восстановлен из временной копии.|立即中断 UPX 并取消批次的其余项目？如果当前文件正在被修改，将从临时副本恢复。|क्या UPX अभी रोकें और शेष बैच रद्द करें? यदि वर्तमान फ़ाइल बदली जा रही है, तो उसे अस्थायी प्रति से पुनर्स्थापित किया जाएगा।
+
+Stop execution|Detener ejecución|Arresta esecuzione|Ausführung stoppen|Arrêter l’exécution|Остановить выполнение|停止执行|निष्पादन रोकें
+Immediately|Inmediatamente|Immediatamente|Sofort|Immédiatement|Немедленно|立即|तुरंत
+After current file|Después del archivo actual|Dopo il file corrente|Nach aktueller Datei|Après le fichier actuel|После текущего файла|当前文件完成后|वर्तमान फ़ाइल के बाद
+
+Context menu|Menú contextual|Menu contestuale|Kontextmenü|Menu contextuel|Контекстное меню|右键菜单|संदर्भ मेनू
+Add to list|Añadir a la lista|Aggiungi all'elenco|Zur Liste hinzufügen|Ajouter à la liste|Добавить в список|添加到列表|सूची में जोड़ें
+Could not register the context menu.|No se pudo registrar el menú contextual.|Impossibile registrare il menu contestuale.|Kontextmenü konnte nicht registriert werden.|Impossible d'enregistrer le menu contextuel.|Не удалось зарегистрировать контекстное меню.|无法注册右键菜单।|संदर्भ मेनू पंजीकृत नहीं किया जा सका।
+Create backup before modifying the selected files?|¿Desea crear una copia de seguridad antes de modificar los archivos seleccionados?|Creare un backup prima di modificare i file selezionati?|Vor dem Ändern der ausgewählten Dateien ein Backup erstellen?|Créer une sauvegarde avant de modifier les fichiers sélectionnés ?|Создать резервную копию перед изменением выбранных файлов?|在修改所选文件之前是否创建备份？|क्या चयनित फ़ाइलों को बदलने से पहले बैकअप बनाना चाहते हैं?

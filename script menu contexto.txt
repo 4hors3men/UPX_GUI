@@ -1,0 +1,26 @@
+### EXECUTAR NO POWERSHELL
+
+$exe = "$PWD\UPX_GUI.exe"
+$exts = @(".exe", ".dll", ".sys", ".ocx", ".cpl", ".scr", ".com", ".acm", ".ax")
+foreach ($ext in $exts) {
+    $base = "Registry::HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\$ext\shell\UPXGUI"
+    
+    # Cria as chaves e os subdiretórios 'command' necessários
+    New-Item -Path "$base\shell\01_add\command" -Force | Out-Null
+    New-Item -Path "$base\shell\02_compress\command" -Force | Out-Null
+    New-Item -Path "$base\shell\03_decompress\command" -Force | Out-Null
+
+    Set-ItemProperty -Path $base -Name "MUIVerb" -Value "UPX GUI"
+    Set-ItemProperty -Path $base -Name "Icon" -Value "$exe,0"
+    Set-ItemProperty -Path $base -Name "SubCommands" -Value ""
+
+    Set-ItemProperty -Path "$base\shell\01_add" -Name "MUIVerb" -Value "Adicionar à lista"
+    Set-ItemProperty -Path "$base\shell\01_add\command" -Name "(default)" -Value "`"$exe`" --ctx-add `"%1`""
+
+    Set-ItemProperty -Path "$base\shell\02_compress" -Name "MUIVerb" -Value "Comprimir"
+    Set-ItemProperty -Path "$base\shell\02_compress\command" -Name "(default)" -Value "`"$exe`" --ctx-compress `"%1`""
+
+    Set-ItemProperty -Path "$base\shell\03_decompress" -Name "MUIVerb" -Value "Descomprimir"
+    Set-ItemProperty -Path "$base\shell\03_decompress\command" -Name "(default)" -Value "`"$exe`" --ctx-decompress `"%1`""
+}
+Write-Host "Menu de contexto registrado com sucesso!" -ForegroundColor Green

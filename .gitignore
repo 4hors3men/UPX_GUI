@@ -1,0 +1,50 @@
+# UPX GUI — arquivos gerados na compilação (não vão para o GitHub)
+
+# Saídas do compilador
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.res
+*.tlog
+*.lastbuildstate
+
+# Pastas de build (Visual Studio / CMake / MinGW / Zig)
+Debug/
+Release/
+x64/
+x86/
+Win32/
+build/
+out/
+dist/
+.vs/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+
+# Arquivos temporários do editor e do sistema
+*.tmp
+*.log
+*.bak
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Configuração local do app (gerada ao rodar; não é código-fonte)
+config.ini
