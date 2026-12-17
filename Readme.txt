@@ -335,15 +335,6 @@ ALTERAÇÕES 1.0.33
 Imediatamente usa apenas Alt+P, I: abra Parar execução com Alt+P, solte
  as teclas e pressione I. Alt+X removido. Menu e hints atualizados.
 
-ALTERAÇÕES 1.0.40
-Barra de rolagem da grid dos arquivos escura no tema escuro (a ListView mantém o tema DarkMode_Explorer). O botão passa a se chamar "Menu contexto" (antes "Menu de contexto").
-
-ALTERAÇÕES 1.0.39
-Layout da faixa de opções conforme o novo mockup: combos Nível / estratégia (188), Algoritmo (169) e Filtro (190) mais largos e à direita; botões Opções avançadas… (188), Realizar backup em x=221, Backups… (190), Menu de contexto (137) em x=611; Perfis… e Ajuda UPX ancorados à direita.
-
-ALTERAÇÕES 1.0.38
-Layout da faixa de opções conforme o mockup: combos Nível / estratégia, Algoritmo e Filtro mais estreitos e à esquerda; linha de botões com Opções avançadas…, Realizar backup, Backups…, Menu de contexto, Perfis… e Ajuda UPX. O checkbox de backup passa a se chamar "Realizar backup". Dropdowns dos combos abrem com 310 de largura. Barra de título de Opções avançadas escura no tema escuro; botões de seta dos combos escuros no tema escuro.
-
 ALTERAÇÕES 1.0.37
 Menu de contexto vira botão com seta: Adicionar registra o menu UPX GUI no
  Explorer; Remover apaga o registro. A opção indisponível fica cinza. Alt+X
@@ -351,3 +342,12 @@ Menu de contexto vira botão com seta: Adicionar registra o menu UPX GUI no
  de contexto seguem o tema claro/escuro. Tema escuro passa para o lado de
  Adicionar diretório…. Corrigida a cor da barra de seleção dos combos em
  Opções avançadas no tema escuro.
+ 
+ALTERAÇÕES 1.0.38
+Layout da faixa de opções conforme o mockup: combos Nível / estratégia, Algoritmo e Filtro mais estreitos e à esquerda; linha de botões com Opções avançadas…, Realizar backup, Backups…, Menu de contexto, Perfis… e Ajuda UPX. O checkbox de backup passa a se chamar "Realizar backup". Dropdowns dos combos abrem com 310 de largura. Barra de título de Opções avançadas escura no tema escuro; botões de seta dos combos escuros no tema escuro.
+
+ALTERAÇÕES 1.0.39
+Layout da faixa de opções conforme o novo mockup: combos Nível / estratégia (188), Algoritmo (169) e Filtro (190) mais largos e à direita; botões Opções avançadas… (188), Realizar backup em x=221, Backups… (190), Menu de contexto (137) em x=611; Perfis… e Ajuda UPX ancorados à direita.
+
+ALTERAÇÕES 1.0.40
+Barra de rolagem da grid dos arquivos escura no tema escuro (a ListView mantém o tema DarkMode_Explorer). O botão passa a se chamar "Menu contexto" (antes "Menu de contexto").
