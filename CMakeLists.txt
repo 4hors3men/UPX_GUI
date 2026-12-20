@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(UPX_GUI VERSION 1.0.40 LANGUAGES CXX RC)
+project(UPX_GUI VERSION 1.0.41 LANGUAGES CXX RC)
 if(NOT WIN32)
   message(FATAL_ERROR "Este projeto requer um compilador Windows (MSVC ou MinGW).")
 endif()

@@ -3,8 +3,8 @@
 101 ICON "app.ico"
 1 RT_MANIFEST "app.manifest"
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION 1,0,40,0
-PRODUCTVERSION 1,0,40,0
+FILEVERSION 1,0,41,0
+PRODUCTVERSION 1,0,41,0
 FILEOS VOS_NT_WINDOWS32
 FILETYPE VFT_APP
 BEGIN
@@ -14,9 +14,9 @@ BEGIN
   BEGIN
    VALUE "CompanyName", "Caio Fonseca\0"
    VALUE "FileDescription", "Interface gráfica para UPX\0"
-   VALUE "FileVersion", "1.0.40\0"
+   VALUE "FileVersion", "1.0.41\0"
    VALUE "ProductName", "UPX GUI\0"
-   VALUE "ProductVersion", "1.0.40\0"
+   VALUE "ProductVersion", "1.0.41\0"
    VALUE "LegalCopyright", "Copyright © 2026 Caio Fonseca. Todos os direitos reservados.\0"
   END
  END

@@ -1,4 +1,4 @@
-# UPX GUI 1.0.40
+# UPX GUI 1.0.41
 
 Interface gráfica nativa em C++ para Windows 10/11 x64. A pasta `dist` contém a aplicação e o UPX oficial 5.2.1. Não é necessário instalar .NET, Qt, Python ou o Visual Studio para usar o executável.
 
@@ -317,6 +317,10 @@ Menu Parar execução (Alt+P, I/A), setas nos botões com menu, barra única par
 ## 1.0.33
 
 Imediatamente: apenas Alt+P, I. Acesso direto por Alt+X removido.
+
+## 1.0.41
+
+Menu do botão Perfis… passa a ser desenhado conforme o tema, como os de Marcar, Backups… e Menu contexto: no tema escuro, fundo escuro e texto claro, com o item sob o mouse/teclado em azul. Antes ele usava o menu nativo do Windows, que ficava claro mesmo com o tema escuro aplicado. O menu Parar execução tinha o mesmo problema e foi convertido junto (os itens cinza — Imediatamente e Após arquivo atual — passam a ser itens desativados do menu temático).
 
 ## 1.0.40
 

@@ -241,7 +241,7 @@ inline constexpr Entry catalog[]={
     {L"\r\n===== Novo lote =====\r\n",L"\r\n===== New batch =====\r\n"},
     {L"\r\nArquivo: ",L"\r\nFile: "},
     {L" \"arquivo\"",L" \"file\""},
-    {L"UPX GUI 1.0.40\r\nInterface nativa C++ / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nTodos os direitos reservados.\r\n\r\nUPX é um projeto independente de Markus Oberhumer,\r\nLaszlo Molnar e John Reiser. Licenças na pasta UPX-licencas.",L"UPX GUI 1.0.40\r\nNative C++ interface / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nAll rights reserved.\r\n\r\nUPX is an independent project by Markus Oberhumer,\r\nLaszlo Molnar and John Reiser. See the UPX-licencas folder for licenses."},
+    {L"UPX GUI 1.0.41\r\nInterface nativa C++ / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nTodos os direitos reservados.\r\n\r\nUPX é um projeto independente de Markus Oberhumer,\r\nLaszlo Molnar e John Reiser. Licenças na pasta UPX-licencas.",L"UPX GUI 1.0.41\r\nNative C++ interface / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nAll rights reserved.\r\n\r\nUPX is an independent project by Markus Oberhumer,\r\nLaszlo Molnar and John Reiser. See the UPX-licencas folder for licenses."},
     {L"Arquivo;Status;Progresso;Antes (bytes);Depois (bytes);Original UPX (bytes);Comprimido UPX (bytes);Ratio (%);Economia (%);Formato;Caminho\r\n",L"File;Status;Progress;Before (bytes);After (bytes);UPX original (bytes);UPX compressed (bytes);Ratio (%);Savings (%);Format;Path\r\n"},
     {L"Backups…",L"Backups…"},
     {L"Restaurar backups",L"Restore backups"},
@@ -351,7 +351,7 @@ inline const wchar_t* tr(const wchar_t* text){
   auto slash=view.find(L"\r\n");
   if(slash!=std::wstring_view::npos){
    static std::wstring aboutCache;
-   std::wstring_view base=L"UPX GUI 1.0.40\r\nInterface nativa C++ / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nTodos os direitos reservados.\r\n\r\nUPX é um projeto independente de Markus Oberhumer,\r\nLaszlo Molnar e John Reiser. Licenças na pasta UPX-licencas.";
+   std::wstring_view base=L"UPX GUI 1.0.41\r\nInterface nativa C++ / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nTodos os direitos reservados.\r\n\r\nUPX é um projeto independente de Markus Oberhumer,\r\nLaszlo Molnar e John Reiser. Licenças na pasta UPX-licencas.";
    auto aboutIt=lookup().find(base);
    if(aboutIt!=lookup().end()){
     std::wstring_view trans=translated(aboutIt->second,active());

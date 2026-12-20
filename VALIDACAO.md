@@ -1,3 +1,8 @@
+# Versão 1.0.41 — menu do Perfis (e do Parar execução) conforme o tema
+
+- Menu do botão Perfis… (Salvar/Carregar perfil…) passa a usar o showThemedPopup, como Marcar, Backups… e Menu contexto: fundo escuro e texto claro no tema escuro, item sob o mouse em azul. Antes usava o menu nativo, claro mesmo com o tema escuro. O menu Parar execução tinha o mesmo problema e foi convertido junto (itens cinza viram itens desativados do menu temático).
+- Validação: src/main.cpp compilado para Windows x64 (zig cross). Teste de UI estendido (itens do Perfis e item desativado do Parar execução, medir + desenhar) aprovado sob Wine. O menu em si (popup) não é pintado na tela sob Wine (janela possuída), então a cor do popup só pode ser confirmada no Windows real; o desenho dos itens foi verificado pelo teste de desenho em DIB.
+
 # Versão 1.0.40 — barra de rolagem da grid escura e botão "Menu contexto"
 
 - Barra de rolagem da grid dos arquivos escura no tema escuro: a ListView mantém o tema DarkMode_Explorer (antes o tema era limpo e a barra ficava clara, no estilo clássico). As cores das linhas (NM_CUSTOMDRAW), o cabeçalho (headerProc) e o fundo/texto (ListView_SetBkColor/SetTextColor) não mudam.

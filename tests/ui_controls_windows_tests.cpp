@@ -63,24 +63,31 @@ int wmain(){
         SelectObject(mem,oldBmp);DeleteObject(bmp);DeleteDC(mem);
         SetCursorPos(saved.x,saved.y);
     }
-    { // Menus temáticos (Marcar/Backups/Menu contexto): medir + desenhar um item
-      // fabricado, nos dois temas, sem abrir um popup de verdade.
+    { // Menus temáticos (Marcar/Backups/Menu contexto/Perfis/Parar execução):
+      // medir + desenhar itens fabricados, nos dois temas, sem abrir um popup.
         std::vector<PopupItem> items;
         items.push_back({L"Adicionar\tAlt+X, A",1,false,false});
         items.push_back({{},0,true,false});
         items.push_back({L"Remover\tAlt+X, R",2,false,false});
+        items.push_back({L"Salvar perfil…\tAlt+F, S",1,false,false});
+        items.push_back({L"Carregar perfil…\tAlt+F, C",2,false,false});
+        items.push_back({L"Imediatamente\tAlt+P, I",1,false,true});
         activePopupItems=&items;
         MEASUREITEMSTRUCT ms{};ms.CtlType=ODT_MENU;ms.itemID=1;ms.itemData=0;
         assert(SendMessageW(win,WM_MEASUREITEM,0,reinterpret_cast<LPARAM>(&ms))==TRUE&&ms.itemHeight>0&&ms.itemWidth>0);
         MEASUREITEMSTRUCT sep{};sep.CtlType=ODT_MENU;sep.itemID=0;sep.itemData=1;
         assert(SendMessageW(win,WM_MEASUREITEM,0,reinterpret_cast<LPARAM>(&sep))==TRUE&&sep.itemHeight>0);
+        for(ULONG_PTR data:{3,4,5}){
+            MEASUREITEMSTRUCT extra{};extra.CtlType=ODT_MENU;extra.itemID=1;extra.itemData=data;
+            assert(SendMessageW(win,WM_MEASUREITEM,0,reinterpret_cast<LPARAM>(&extra))==TRUE&&extra.itemHeight>0&&extra.itemWidth>0);
+        }
         BITMAPINFO bi{};bi.bmiHeader.biSize=sizeof(bi.bmiHeader);bi.bmiHeader.biWidth=400;bi.bmiHeader.biHeight=-30;
         bi.bmiHeader.biPlanes=1;bi.bmiHeader.biBitCount=32;bi.bmiHeader.biCompression=BI_RGB;
         void* bits=nullptr;HDC mem=CreateCompatibleDC(nullptr);HBITMAP bmp=CreateDIBSection(mem,&bi,DIB_RGB_COLORS,&bits,nullptr,0);
         HGDIOBJ oldBmp=SelectObject(mem,bmp);
-        auto drawMenuItem=[&](UINT state)->COLORREF{
+        auto drawMenuItem=[&](UINT state,ULONG_PTR data=0)->COLORREF{
             DRAWITEMSTRUCT d{};d.CtlType=ODT_MENU;d.CtlID=1;d.itemID=1;d.itemAction=ODA_DRAWENTIRE;
-            d.itemState=state;d.hwndItem=nullptr;d.hDC=mem;d.rcItem={0,0,400,30};d.itemData=0;
+            d.itemState=state;d.hwndItem=nullptr;d.hDC=mem;d.rcItem={0,0,400,30};d.itemData=data;
             assert(SendMessageW(win,WM_DRAWITEM,1,reinterpret_cast<LPARAM>(&d))==TRUE);
             return GetPixel(mem,200,15);
         };
@@ -90,6 +97,8 @@ int wmain(){
             if(dark){assert(sel==RGB(0,105,200));assert(plain==theme::surface());}
             else{assert(sel==GetSysColor(COLOR_HIGHLIGHT));assert(plain==GetSysColor(COLOR_MENU));}
         }
+        theme::dark=true;theme::brushes();theme::apply(win);
+        assert(drawMenuItem(ODS_GRAYED,5)==theme::surface());
         SelectObject(mem,oldBmp);DeleteObject(bmp);DeleteDC(mem);
         activePopupItems=nullptr;
     }

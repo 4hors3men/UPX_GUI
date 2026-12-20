@@ -1,3 +1,28 @@
+# CHANGELOG — UPX GUI 1.0.41
+
+Data: 20 de dezembro de 2026. Versão anterior: 1.0.40.
+
+## Menu do botão Perfis… no tema escuro
+
+- O menu do botão **Perfis…** (Salvar perfil… / Carregar perfil…) usava o menu nativo do Windows (`TrackPopupMenu` direto), e ficava claro mesmo com o tema escuro aplicado. Agora ele usa o `showThemedPopup`, como os menus de Marcar, Backups… e Menu contexto: fundo escuro e texto claro no tema escuro, cores do sistema no tema claro, item sob o mouse/teclado em azul. Os rótulos, atalhos (Alt+F, S / Alt+F, C) e o comportamento (Salvar abre o diálogo de salvar, Carregar abre o de carregar) não mudam.
+- O menu **Parar execução** tinha exatamente o mesmo problema (menu nativo) e foi convertido junto: os itens cinza passam a ser itens desativados do menu temático — "Imediatamente" fica desativado quando não há lote em andamento, e "Após arquivo atual" fica desativado depois que a parada já foi solicitada.
+- O menu de idioma continua nativo, porque ele mostra as bandeiras ao lado de cada idioma (bitmaps), e o `showThemedPopup` não suporta bitmaps. Não é o mesmo caso.
+- Arquivo: `src/main.cpp` (casos `SAVEPROFILE` e `STOP` no `WM_COMMAND`).
+
+## Versão
+
+- 1.0.41 em `src/main.cpp` (título e Sobre), `src/i18n.hpp`, `src/translations.hpp`, `src/app.rc`, `src/app.manifest`, `CMakeLists.txt`, `LEIA-ME.md`, `Readme.txt` e `VERSIONAMENTO.md`.
+
+## Testes incluídos
+
+- `tests/ui_controls_windows_tests.cpp`: o bloco de menus temáticos passa a medir os itens do Perfis (Salvar/Carregar perfil…) e o item desativado do Parar execução, e desenha o item desativado no tema escuro (fundo da superfície).
+
+## O que testar no Windows
+
+1. No tema escuro, abrir o menu do botão Perfis…: fundo escuro, texto claro, item sob o mouse em azul. No tema claro, continua como antes.
+2. No tema escuro, com um lote em andamento, abrir o menu Parar execução (Alt+P): fundo escuro, e os itens indisponíveis em cinza.
+
+
 # CHANGELOG — UPX GUI 1.0.40
 
 Data: 16 de dezembro de 2026. Versão anterior: 1.0.39.

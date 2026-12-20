@@ -1554,13 +1554,13 @@ LRESULT CALLBACK windowProc(HWND h,UINT msg,WPARAM w,LPARAM l) {
             set(STATUS,tr(L"Interrompendo o processo atual…"));break;
         case STOP:{
             if(!busy||(abortRequested&&processingBatch))break;
-            HMENU menu=CreatePopupMenu();if(!menu)break;
+            std::vector<PopupItem> items;
             auto immediately=core::menuMnemonic(tr(L"Imediatamente"),L'I')+L"\tAlt+P, I";
             auto after=core::menuMnemonic(tr(L"Após arquivo atual"),L'A')+L"\tAlt+P, A";
-            AppendMenuW(menu,MF_STRING|(processingBatch?0:MF_GRAYED),1,immediately.c_str());
-            AppendMenuW(menu,MF_STRING|(stopRequested?MF_GRAYED:0),2,after.c_str());
+            items.push_back({immediately,1,false,!processingBatch});
+            items.push_back({after,2,false,stopRequested});
             RECT r;GetWindowRect(controls[STOP],&r);
-            auto selected=TrackPopupMenu(menu,TPM_RETURNCMD|TPM_NONOTIFY,r.left,r.bottom,0,win,nullptr);DestroyMenu(menu);
+            auto selected=showThemedPopup(items,r.left,r.bottom,0);
             if(selected&&busy)SendMessageW(h,WM_COMMAND,MAKEWPARAM(selected==1?ABORTNOW:STOPAFTER,BN_CLICKED),0);
             break;
         }
@@ -1570,11 +1570,12 @@ LRESULT CALLBACK windowProc(HWND h,UINT msg,WPARAM w,LPARAM l) {
         case EXPORT:exportResults();break;
         case IMPORTCSV:importCsv();break;
         case SAVEPROFILE:{
-            if(busy)break;HMENU menu=CreatePopupMenu();if(!menu)break;
+            if(busy)break;
+            std::vector<PopupItem> items;
             const wchar_t* labels[]={L"Salvar perfil…",L"Carregar perfil…"};const wchar_t keys[]={L'S',L'C'};
-            for(int i=0;i<2;++i){auto label=core::menuMnemonic(tr(labels[i]),keys[i])+L"\tAlt+F, "+std::wstring(1,keys[i]);AppendMenuW(menu,MF_STRING,i+1,label.c_str());}
+            for(int i=0;i<2;++i)items.push_back({core::menuMnemonic(tr(labels[i]),keys[i])+L"\tAlt+F, "+std::wstring(1,keys[i]),static_cast<UINT>(i+1)});
             RECT r;GetWindowRect(controls[SAVEPROFILE],&r);
-            auto selected=TrackPopupMenu(menu,TPM_RETURNCMD|TPM_NONOTIFY,r.left,r.bottom,0,win,nullptr);DestroyMenu(menu);
+            auto selected=showThemedPopup(items,r.left,r.bottom,0);
             if(selected==1||selected==2)profileDialog(selected==1);break;
         }
         case CLEARLOG:logText.clear();set(LOG,L"");break;
@@ -1608,7 +1609,7 @@ LRESULT CALLBACK windowProc(HWND h,UINT msg,WPARAM w,LPARAM l) {
         case LANGUAGE:
             chooseLanguage();
             break;
-        case ABOUT:note(tr(L"UPX GUI 1.0.40\r\nInterface nativa C++ / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nTodos os direitos reservados.\r\n\r\nUPX é um projeto independente de Markus Oberhumer,\r\nLaszlo Molnar e John Reiser. Licenças na pasta UPX-licencas."),true);break;
+        case ABOUT:note(tr(L"UPX GUI 1.0.41\r\nInterface nativa C++ / Windows x64\r\n\r\nCopyright © 2026 Caio Fonseca.\r\nTodos os direitos reservados.\r\n\r\nUPX é um projeto independente de Markus Oberhumer,\r\nLaszlo Molnar e John Reiser. Licenças na pasta UPX-licencas."),true);break;
         }return 0;
     }
     case EVENT:{
@@ -1693,7 +1694,7 @@ int WINAPI wWinMain(HINSTANCE inst,HINSTANCE,PWSTR,int show) {
     wc.lpfnWndProc=loadingProc;wc.lpszClassName=L"UPXGUI_LOADING";RegisterClassExW(&wc);
     wc.lpfnWndProc=advancedProc;wc.lpszClassName=L"UPXGUI_ADV";RegisterClassExW(&wc);
     RECT work;SystemParametersInfoW(SPI_GETWORKAREA,0,&work,0);int width=scale(1120),height=std::min(scale(835),static_cast<int>(work.bottom-work.top));
-    win=CreateWindowExW(WS_EX_CONTROLPARENT,L"UPXGUI",L"UPX GUI 1.0.40",WS_OVERLAPPEDWINDOW,
+    win=CreateWindowExW(WS_EX_CONTROLPARENT,L"UPXGUI",L"UPX GUI 1.0.41",WS_OVERLAPPEDWINDOW,
         std::max(work.left,work.left+(work.right-work.left-width)/2),work.top+(work.bottom-work.top-height)/2,width,height,nullptr,nullptr,inst,nullptr);
     if(!win){if(instanceMutex)CloseHandle(instanceMutex);releaseGlobe();OleUninitialize();DeleteObject(font);DeleteObject(logFont);return 1;}
     ShowWindow(win,show);UpdateWindow(win);
