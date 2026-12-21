@@ -9,6 +9,13 @@ Data: 20 de dezembro de 2026. Versão anterior: 1.0.40.
 - O menu de idioma continua nativo, porque ele mostra as bandeiras ao lado de cada idioma (bitmaps), e o `showThemedPopup` não suporta bitmaps. Não é o mesmo caso.
 - Arquivo: `src/main.cpp` (casos `SAVEPROFILE` e `STOP` no `WM_COMMAND`).
 
+## Documentação (LEIA-ME.md e Readme.txt)
+
+- Reorganização dos dois arquivos: tradução em inglês incluída, com o inglês como primeiro idioma e o português após o separador; nova introdução explicando o objetivo da aplicação ("Interface gráfica para o UPX") e o objetivo do próprio UPX (compactar executáveis mantendo-os executáveis); removido o texto "Não é necessário instalar .NET, Qt, Python ou o Visual Studio para usar o executável."; removido o segmento "Atualização atual — leiaute, totais e temas".
+- Histórico de versões unificado no final de cada idioma, em ordem decrescente (1.0.41 → 1.0.9 no LEIA-ME.md; 1.0.41 → 1.0.22 no Readme.txt), juntando as partes que estavam separadas; os atalhos do menu Marcar passam a ficar junto com os demais atalhos.
+- Na versão para download, o executável fica na raiz da pasta extraída (`UPX_GUI.exe`, sem `dist\`); as licenças ficam na pasta `UPX-licencas` e em `PICOJSON-LICENSE.txt`, ao lado do executável. A referência a `dist\UPX_GUI.exe` permanece apenas na seção de compilação, que é a saída do build a partir do código-fonte.
+- Arquivos: `LEIA-ME.md`, `Readme.txt`. Sem alteração de código; versão continua 1.0.41.
+
 ## Versão
 
 - 1.0.41 em `src/main.cpp` (título e Sobre), `src/i18n.hpp`, `src/translations.hpp`, `src/app.rc`, `src/app.manifest`, `CMakeLists.txt`, `LEIA-ME.md`, `Readme.txt` e `VERSIONAMENTO.md`.
