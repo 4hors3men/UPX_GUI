@@ -15,6 +15,7 @@ Data: 20 de dezembro de 2026. Versão anterior: 1.0.40.
 - Histórico de versões unificado no final de cada idioma, em ordem decrescente (1.0.41 → 1.0.9 no LEIA-ME.md; 1.0.41 → 1.0.22 no Readme.txt), juntando as partes que estavam separadas; os atalhos do menu Marcar passam a ficar junto com os demais atalhos.
 - Na versão para download, o executável fica na raiz da pasta extraída (`UPX_GUI.exe`, sem `dist\`); as licenças ficam na pasta `UPX-licencas` e em `PICOJSON-LICENSE.txt`, ao lado do executável. A referência a `dist\UPX_GUI.exe` permanece apenas na seção de compilação, que é a saída do build a partir do código-fonte.
 - Arquivos: `LEIA-ME.md`, `Readme.txt`. Sem alteração de código; versão continua 1.0.41.
+- `README.md` criado com o mesmo conteúdo do `LEIA-ME.md` reorganizado: o GitHub só exibe como readme padrão o arquivo chamado `README.md`; o `LEIA-ME.md` continua no projeto.
 
 ## Versão
 
